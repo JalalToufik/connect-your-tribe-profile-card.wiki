@@ -10,6 +10,10 @@ In de analysefase heb ik geïnventariseerd wat er moet gebeuren om de taak uit t
 * Overzetten van mijn visitekaartje naar Node
 * Testen
 
+## Ontwerpen
+
+We slaan deze eerste cycle de ontwerpfase over.
+
 ## Bouwen
 
 In de bouwfase heb ik mijn eerdere visitekaartje over gezet naar Node.
@@ -32,10 +36,9 @@ Integreren slaan we over omdat dat met Node een aantal extra stappen kost.
 
 ## Testen
 
-Testen doen je deze cycle kort, je checkt of jouw visitekaartje werkt in deze nieuwe omgeving.
+Testen doen we in deze cycle kort, ik heb  gecheckt of mijn visitekaartje werkt in deze nieuwe omgeving.
 
-Aanpak testen
-Start het je visitekaartje op door in de terminal het commando npm start uit te voeren. Als het goed is komt een melding te staan over het opstarten van de server: Application started on http://localhost:8000/, open deze url in je browser.
-Laat als het werkt met gepaste trots jouw oude visitekaartje zien aan een klasgenoot. Geef ook even een seintje aan je docent.
-Als alles werkt zet je je server weer uit door in de terminal de toetscombinatie ^c (control + c) in te voeren.
-Besef dat je net de eerste stappen in Node/Express/EJS hebt gezet, hier begint jouw serverside avontuur! Ontspan even, we gaan woensdag verder met het maken van jouw visitekaartje met een REST API en JSON.
+Vervolgens is het mij gelukt om volledig mijn visitekaartje online te krijgen.
+
+![image](https://user-images.githubusercontent.com/112856590/216961580-e5a14f3d-5bb1-4e34-bc75-de62ca3231a3.png)
+
