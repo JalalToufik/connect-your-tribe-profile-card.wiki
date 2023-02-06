@@ -2,15 +2,23 @@
 
 ## Analyseren
 
-Voor je aan de slag kunt met het herontwerpen en bouwen van je visitekaartje moet je jouw gegevens in de WHOIS API aanvullen, daarna bepaal je hoe je te werk gaat.
+Voor ik aan de slag kon gaan met het herontwerpen en bouwen van mijn visitekaartje heb ik eerst gegevens in de WHOIS API ingevuld.
 
-Aanpak WHOIS API
-Ga naar de whois FDND API: https://whois.fdnd.nl/
-Zoek jouw id op in de members lijst: https://whois.fdnd.nl/docs/members.
-Gebruik jouw id in het admin formulier en vul de ontbrekende gegevens in: https://whois.fdnd.nl/admin. In het ‘bio’ veld kan je ook HTML elementen gebruiken.
-Sla jouw gegevens op. (Na het opslaan duurt het een paar minuten voordat jouw gegevens te zien zijn)
-Ga naar de GET member pagina op jouw gegevens in JSON te bekijken: https://whois.fdnd.nl/docs/member
-Aanpak analyse
+**Aanpak WHOIS API**
+* Ben eerst gaan surfen naar de whois FDND API: https://whois.fdnd.nl/ 
+* Hier heb ik mijn id opgezocht in de members lijst: https://whois.fdnd.nl/docs/members.
+
+![image](https://user-images.githubusercontent.com/112856590/216967067-7766ef28-ee0c-4fbf-9573-4160fd0050f0.png)
+
+* Admin formulier ingevuld.
+
+![image](https://user-images.githubusercontent.com/112856590/216968330-f4f54761-98ab-4f25-af57-eadf48f2a23a.png)
+
+* Op de GET member pagina heb ik gecheckt of mijn gegevens in JSON te bekijken zijn: https://whois.fdnd.nl/docs/member
+***
+
+**Aanpak analyse**
+
 Lees de rest van deze uitleg door en stel vast welke stappen je gaat nemen om jouw kaartje te herontwerpen.
 (Optioneel, als je daar headspace voor hebt) Richt een project board in op GitHub:
 
