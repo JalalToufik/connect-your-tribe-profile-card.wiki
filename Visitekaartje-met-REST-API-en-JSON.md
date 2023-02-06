@@ -19,10 +19,8 @@ Voor ik aan de slag kon gaan met het herontwerpen en bouwen van mijn visitekaart
 
 **Aanpak analyse**
 
-Lees de rest van deze uitleg door en stel vast welke stappen je gaat nemen om jouw kaartje te herontwerpen.
-(Optioneel, als je daar headspace voor hebt) Richt een project board in op GitHub:
+Dit zijn de stappen die ik ga nemen om mijn kaartje te herontwerpen.
 
-Zet projects aan op deze repository in GitHub.
 Schiet de zojuist bepaalde stappen als issue in op de repository voor jouw visitekaartje.
 Maak een project board aan en neem alle issues op als Todo.
 Sleep jouw eerste taak naar de Doing kolom en ga aan de slag.
