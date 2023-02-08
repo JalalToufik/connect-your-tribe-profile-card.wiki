@@ -65,7 +65,7 @@ Alles werkt lokaal en in deze fase ben ik verder gaan publiceren van mijn projec
 
 1. Ik heb gecheckt voor de laatste keer of alles lokaal werkt door mijn server op te starten.
 2. Ik heb een Commit en Push gedaan op mijn project naar GitHub
-3. ik heb mij aangemeld met behulp van GitHub aan bij [cyclic.sh](https://www.cyclic.sh/)
+3. ik heb mij aangemeld met behulp van GitHub bij [cyclic.sh](https://www.cyclic.sh/)
 4. Hier heb ik mijn project gepubliceerd.
 5. Ik heb gecheckt of alles nog werkt en heb mijn url in mijn repository op GitHub gezet. 
 
