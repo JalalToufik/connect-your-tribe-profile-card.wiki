@@ -59,20 +59,20 @@ Hier mijn check naar de server om te kijken of de wijzigingen goed doorgevoerd z
 
 ## Integreren
 
-Als je helemaal klaar bent en alles lokaal werkt ga je verder met het publiceren van jouw project op internet. Omdat we met Node werken is dit iets ingewikkelder dan voorheen, er moet namelijk een serveromgeving opgestart worden. Wij gebruiken cyclic.sh als hostingpartij maar je mag natuurlijk je eigen voorkeur volgen als die anders is.
+Alles werkt lokaal en in deze fase ben ik verder gaan publiceren van mijn project op het internet. Omdat we met Node werken is dit iets ingewikkelder dan voorheen, er moet namelijk een serveromgeving opgestart worden. Wij gebruiken cyclic.sh als hostingpartij.
 
-Aanpak integreerfase
-Check nog een laatste keer of alles lokaal werkt door je server op te starten.
-Commit en Push jouw project naar GitHub
-Meld je met behulp van GitHub aan bij [cyclic.sh](https://www.cyclic.sh/)
-Klik op [Deploy](https://app.cyclic.sh/#/deploy) en selecteer het tabblad Link Your Own om jouw project te publiceren.
-Zoek de juiste repository, connect-your-tribe-profile-card als je niets hernoemd hebt. Cyclic importeert jouw code en voert npm start uit.
-Er wordt een unieke naam voor jouw project gegenereerd, de naam van het voorbeeld is https://wandering-hare-overshirt.cyclic.app/.
-Open je visitekaartje in je browser, check of alles werkt en voer daarna deze url in bij jouw repository op GitHub. Op deze manier kan je snel naar jouw visitekaartje navigeren.
-(Optioneel) De naam die cyclic genereert is best awkward. Je kunt een eigen domeinnaam koppelen maar dit kost je € 7,50 per jaar (€ 0,99 eerste jaar). Als je uitleg wilt volg je het Nerd klasje aankomende weken waarin we dat gaan doen.
-Materiaal integratiefase
-[Cyclic Hosting](https://www.cyclic.sh/)
-[Registratie domeinnaam @ Transip](https://www.transip.nl/)
+**Aanpak integreerfase**
+
+1. Ik heb gecheckt voor de laatste keer of alles lokaal werkt door mijn server op te starten.
+2. Ik heb een Commit en Push gedaan op mijn project naar GitHub
+3. ik heb mij aangemeld met behulp van GitHub aan bij [cyclic.sh](https://www.cyclic.sh/)
+4. Hier heb ik mijn project gepubliceerd.
+5. Ik heb gecheckt of alles nog werkt en heb mijn url in mijn repository op GitHub gezet. 
+
+![image](https://user-images.githubusercontent.com/112856590/217507565-d5535222-eec3-4418-9bdb-f4ab3e0d4550.png)
+
+![image](https://user-images.githubusercontent.com/112856590/217507740-0f5fb313-7a88-447b-9eee-a637a07503a9.png)
+
 
 ## Testen
 
