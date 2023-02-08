@@ -12,9 +12,12 @@ Voor ik aan de slag kon gaan met het herontwerpen en bouwen van mijn visitekaart
 
 * Admin formulier ingevuld.
 
-![image](https://user-images.githubusercontent.com/112856590/216968330-f4f54761-98ab-4f25-af57-eadf48f2a23a.png)
+![image](https://user-images.githubusercontent.com/112856590/217493517-668ffb13-1be1-4f10-907b-57e18aec4408.png)
 
 * Op de GET member pagina heb ik gecheckt of mijn gegevens in JSON te bekijken zijn: https://whois.fdnd.nl/docs/member
+
+![image](https://user-images.githubusercontent.com/112856590/217496140-ff87da3c-7bcd-4979-bda7-786eedf4dbe3.png)
+
 ***
 
 **Aanpak analyse**
