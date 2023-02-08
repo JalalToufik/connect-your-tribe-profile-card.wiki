@@ -39,18 +39,23 @@ Geef met een afwijkende kleur aan welke gegevens uit whois.fdnd.nl komen.
 
 ## Bouwen
 
-Je realiseert jouw beslissingen uit de ontwerpfase in Node, HTML en CSS.
+Hier realiseer ik mijn beslissingen uit de ontwerpfase in Node, HTML en CSS.
 
-Aanpak bouwfase
-Maak de nieuwe HTML versie van jouw visitekaartje door de .ejs bestanden in /views/ en misschien/views/partials aan te passen. Zet de verwijzing naar CSS even uit en check door je server te starten met npm start even of je wijzigingen goed doorgevoerd zijn.
-Maak de nieuwe CSS versie van jouw visitekaartje door de .css bestanden aan te passen en check even of je wijzigingen goed doorgevoerd zijn.
-Voeg op basis van de uitleg in het college, met behulp van de Fetch API de aanroep naar whois.fdnd.nl toe aan index.js en check of er geen foutmeldingen ontstaan.
-Voer stapje voor stapje de gegevens uit de REST API door in jouw visitekaartje, check na elke stap of alles nog werkt.
-Blijf stapje voor stapje werken, stel vragen aan klasgenoten, op discord of aan een docent als je er niet uit komt.
-Materiaal bouwfase
-[Using the Fetch API @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
-[Documentatie voor res.render() @ expressjs.com](https://expressjs.com/en/4x/api.html#res.render)
-[Embedded JavaScript templating @ ejs.co](https://ejs.co/)
+**Aanpak bouwfase**
+
+1. Hier mijn nieuwe HTML versie van mijn visitekaartje in de .ejs bestanden die ik heb aangepast in views/partials. 
+
+Hier mijn check naar de server om te kijken of de wijzigingen goed doorgevoerd zijn.
+
+![image](https://user-images.githubusercontent.com/112856590/217502851-65fcb178-a66a-43d7-a3fc-ae611f4868af.png)
+
+2. Maak de nieuwe CSS versie van jouw visitekaartje door de .css bestanden aan te passen en check even of je wijzigingen goed doorgevoerd zijn.
+
+3. Voeg op basis van de uitleg in het college, met behulp van de Fetch API de aanroep naar whois.fdnd.nl toe aan index.js en check of er geen foutmeldingen ontstaan.
+
+4. Voer stapje voor stapje de gegevens uit de REST API door in jouw visitekaartje, check na elke stap of alles nog werkt.
+
+
 
 ## Integreren
 
