@@ -32,12 +32,21 @@ Sleep jouw eerste taak naar de Doing kolom en ga aan de slag.
 
 ## Ontwerpen
 
-Het doel en resultaat van dit project is het opnieuw ontwerpen en ontwikkelen van jouw visitekaartje. Enerzijds leer je nieuwe technieken inzetten, je maakt jouw visitekaartje met Node/Express/EJS gebaseerd op een REST API met JSON. Anderzijds maak je na een half jaar oefening een kaartje wat beter gepresenteerd wie jij bent als frontender.
+Het doel en resultaat van dit project is het opnieuw ontwerpen en ontwikkelen van mijn visitekaartje. 
 
-Aanpak ontwerpfase
-Maak een schets voor jouw visitekaartje nieuwe stijl, denk aan alle lessen uit Semester 1: The Static Web.
-Maak een breakdown met goede HTML tags en wat hints over CSS en eventueel JS voor interactie.
-Geef met een afwijkende kleur aan welke gegevens uit whois.fdnd.nl komen.
+**Aanpak ontwerpfase**
+
+* Hier mijn schetsen van mijn  visitekaartje nieuwe stijl. Hier ben ik gaan divergeren voor nieuwe ideeën.
+
+Hier heb ik 3 verschillende lay-outs geschetst, maar was nog niet echt tevreden. 
+
+![image](https://user-images.githubusercontent.com/112856590/218077420-faaf673c-438b-4402-876d-f1f2db50c0f2.png)
+
+
+* Hier in het kort mijn breakdown schets met een interactie.
+
+![image](https://user-images.githubusercontent.com/112856590/218077057-5905df4f-93e1-44ed-bfba-50afbf3baef7.png)
+
 
 ## Bouwen
 
