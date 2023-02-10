@@ -17,9 +17,6 @@ Voor ik aan de slag kon gaan met het herontwerpen en bouwen van mijn visitekaart
 * Op de GET member pagina heb ik gecheckt of mijn gegevens in JSON te bekijken zijn: https://whois.fdnd.nl/docs/member
 
 ![image](https://user-images.githubusercontent.com/112856590/217496140-ff87da3c-7bcd-4979-bda7-786eedf4dbe3.png)
-
-***
-
 **Aanpak analyse**
 
 Dit zijn de stappen die ik ga nemen om mijn kaartje te herontwerpen.
@@ -27,6 +24,8 @@ Dit zijn de stappen die ik ga nemen om mijn kaartje te herontwerpen.
 Schiet de zojuist bepaalde stappen als issue in op de repository voor jouw visitekaartje.
 Maak een project board aan en neem alle issues op als Todo.
 Sleep jouw eerste taak naar de Doing kolom en ga aan de slag.
+
+***
 
 ## Ontwerpen
 
