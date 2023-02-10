@@ -42,11 +42,11 @@ Hier heb ik 3 verschillende lay-outs geschetst, maar was nog niet echt tevreden.
 
 ![image](https://user-images.githubusercontent.com/112856590/218077420-faaf673c-438b-4402-876d-f1f2db50c0f2.png)
 
-
-* Hier in het kort mijn breakdown schets met een interactie.
+* Hier mijn schets waarbij ik ging convergeren met een interactie, die ik vervolgens verder wil uitwerken.
 
 ![image](https://user-images.githubusercontent.com/112856590/218077057-5905df4f-93e1-44ed-bfba-50afbf3baef7.png)
 
+Met dit ontwerp wil ik ervoor zorgen dat mijn visitekaartje gaat flippen.
 
 ## Bouwen
 
