@@ -16,13 +16,16 @@ Voor ik aan de slag kon gaan met het herontwerpen en bouwen van mijn visitekaart
 
 * Op de GET member pagina heb ik gecheckt of mijn gegevens in JSON te bekijken zijn: https://whois.fdnd.nl/docs/member
 
+  Hierbij heb ik ook gebruik gemaakt van de (JSON-viewer) plug-in.
+
 ![image](https://user-images.githubusercontent.com/112856590/217496140-ff87da3c-7bcd-4979-bda7-786eedf4dbe3.png)
+
 **Aanpak analyse**
 
 Dit zijn de stappen die ik ga nemen om mijn kaartje te herontwerpen.
 
-Schiet de zojuist bepaalde stappen als issue in op de repository voor jouw visitekaartje.
-Maak een project board aan en neem alle issues op als Todo.
+To-do
+
 Sleep jouw eerste taak naar de Doing kolom en ga aan de slag.
 
 ***
@@ -75,10 +78,21 @@ Alles werkt lokaal en in deze fase ben ik verder gaan publiceren van mijn projec
 
 ## Testen
 
-In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en jouw visitekaartje voldoet aan standaarden.
+In de testfase heb ik gecontroleerd of mijn aanpassingen werken zoals bedoeld en mijn visitekaartje voldoet aan standaarden.
 
-Aanpak testfase
-Laat jouw visitekaartje testen door een paar klasgenoten.
-Maak aantekeningen van de test, wat valt ze op?
-Schiet issues in voor je testbevindingen.
-Ben je tevreden met het resultaat? Zo niet herhaal dan bovenstaande stappen.
+**Aanpak testfase**
+
+* Laat jouw visitekaartje testen door een paar klasgenoten.
+
+Dit heb ik gedaan doormiddel van een code/design review gedaan met mijn klasgenoten en heb ik mijn werk gepresenteerd. Daarbij is er naar mijn code gekeken en zijn er een aantal issues geschoten. De volgende stappen heb ik ook ondernomen.
+
+* Test visitekaartje in de [w3c validator](https://validator.w3.org/).
+
+![image](https://user-images.githubusercontent.com/112856590/218075492-a8102471-7abe-4dcf-8477-bbdad434c2ce.png)
+
+* Test lighthouse accessibility test.
+
+![image](https://user-images.githubusercontent.com/112856590/218075923-01ef2c06-f31d-4c75-b3f2-c1359b728a86.png)
+
+
+
